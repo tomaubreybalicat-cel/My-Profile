@@ -1,0 +1,335 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>About Me</title>
+<link rel="stylesheet" href="bootstrap-5.3.8-dist/css/bootstrap.css">
+
+<style>
+html { scroll-behavior: smooth; }
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: honeydew;
+    color: darkgreen;
+}
+
+header {
+    background: lightblue;
+    padding: 20px;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    z-index: 1000;
+}
+
+header table {
+    width: 100%;
+}
+
+.logo {
+    font-size: 24px;
+    font-weight: bold;
+    color: darkgreen;
+}
+
+nav ul {
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+}
+
+nav ul li {
+    display: inline;
+    margin-right: 20px;
+}
+
+nav ul li a {
+    text-decoration: none;
+    color: darkgreen;
+}
+
+.sub-menu {
+    background: lightgray;
+    padding: 10px;
+    text-align: center;
+    position: fixed;
+    top: 80px;
+    left: 0;
+    width: 100%;
+    z-index: 999;
+}
+
+.sub-menu ul {
+    list-style-type: none;
+    padding: 0;
+    margin: 0;
+}
+
+.sub-menu ul li {
+    display: inline;
+    margin: 0 20px;
+}
+
+.sub-menu ul li a {
+    text-decoration: none;
+    color: darkgreen;
+}
+
+.main-content {
+    margin-top: 140px;
+}
+
+section {
+    padding: 60px 80px;
+    border-bottom: 1px solid green;
+}
+
+h1, h2 {
+    color: seagreen;
+}
+
+.about-table {
+    width: 100%;
+}
+
+.about-text {
+    padding-right: 40px;
+    text-align: justify;
+}
+
+.about-image img {
+    width: 400px;
+    border-radius: 20px;
+}
+
+.calendar {
+    margin: auto;
+    width: 350px;
+    background: mintcream;
+    padding: 20px;
+    border-radius: 15px;
+}
+
+.calendar table {
+    width: 100%;
+    text-align: center;
+    border-collapse: collapse;
+}
+
+.calendar td {
+    padding: 8px;
+    border: 1px solid green;
+}
+
+.birthday {
+    background: green;
+    color: white;
+    font-weight: bold;
+}
+
+.carousel-item img {
+    height: 500px;
+    object-fit: cover;
+}
+.carousel-item img {
+    cursor: pointer;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+<table>
+<tr>
+<td class="logo">My Portfolio</td>
+<td align="right">
+<nav>
+<ul>
+<li><a href="index.html">Home</a></li>
+<li><a href="aboutme.html">AboutMe</a></li>
+<li><a href="contacts.html">Contacts</a></li>
+
+</ul>
+</nav>
+</td>
+</tr>
+</table>
+</header>
+
+<div class="sub-menu">
+<ul>
+<li><a href="#Latest">Latest Updates</a></li>
+<li><a href="#Birthday">Birthday</a></li>
+<li><a href="#Educational">Educational Background</a></li>
+<li><a href="#Skills">Skills</a></li>
+</ul>
+</div>
+
+<div class="main-content">
+
+<section id="Latest">
+<table class="about-table">
+<tr>
+<td class="about-text">
+<h1>Who Am I</h1>
+<p>
+I am currently studying at Apayao State College taking up the course of Information Technology. I am 20 years old and I am doing my best to finish my studies and reach my dreams. As a student, I try to learn many things that can help me improve my knowledge and skills in technology. I believe that education is very important for building a better future. I consider myself an honest person who always tries to do the right thing in different situations. Honesty is one of the values that guides me in my daily life. I also participate actively in ROTC where I do my best to perform well and follow discipline. Being part of ROTC helps me become stronger, more responsible and more confident. It also teaches me teamwork, leadership and respect for others. I believe that these experiences help shape my character and prepare me for the challenges in the future. I will continue to work hard and improve myself so that I can achieve my goals in life.
+</p>
+</td>
+
+<td class="about-image">
+<img src="pic1.jpg" alt="My Photo">
+</td>
+</tr>
+</table>
+</section>
+
+<section id="Birthday">
+<h2>Birthday</h2>
+
+<div class="calendar">
+<h3 align="center">February 2005</h3>
+<table>
+
+<tr>
+<td>Sun</td><td>Mon</td><td>Tue</td><td>Wed</td>
+<td>Thu</td><td>Fri</td><td>Sat</td>
+</tr>
+
+<tr>
+<td></td><td></td><td>1</td><td>2</td>
+<td>3</td><td>4</td><td>5</td>
+</tr>
+
+<tr>
+<td>6</td><td>7</td><td>8</td><td>9</td>
+<td>10</td><td>11</td><td>12</td>
+</tr>
+
+<tr>
+<td>13</td><td>14</td><td>15</td><td>16</td>
+<td>17</td><td>18</td><td>19</td>
+</tr>
+
+<tr>
+<td class="birthday">20</td><td>21</td><td>22</td><td>23</td>
+<td>24</td><td>25</td><td>26</td>
+</tr>
+
+<tr>
+<td>27</td><td>28</td><td></td><td></td>
+<td></td><td></td><td></td>
+</tr>
+
+</table>
+</div>
+</section>
+
+<section id="Educational">
+<h2>Educational Background</h2>
+
+<div id="carouselExample" class="carousel slide carousel-fade" data-bs-ride="carousel">
+
+<div class="carousel-indicators">
+<button type="button" data-bs-target="#carouselExample" data-bs-slide-to="0" class="active"></button>
+<button type="button" data-bs-target="#carouselExample" data-bs-slide-to="1"></button>
+<button type="button" data-bs-target="#carouselExample" data-bs-slide-to="2"></button>
+</div>
+
+<div class="carousel-inner">
+<div class="carousel-item active">
+<a href="Elementary.html" target="_blank">
+<img src="elem.jpg" class="d-block w-100" alt="">
+</a>
+<div class="carousel-caption">
+<h5>Elementary</h5>
+<p>San Francisco Elementary School</p>
+</div>
+</div>
+
+<div class="carousel-item">
+<a href="SECONDARY.html" target="_blank">
+<img src="sec.jpg" class="d-block w-100" alt="">
+</a>
+<div class="carousel-caption">
+<h5>High School</h5>
+<p>Tumog National Agricultural and Trade High School</p>
+</div>
+</div>
+
+<div class="carousel-item">
+<a href="COLLEGE.html" target="_blank">
+<img src="ASC@.png" class="d-block w-100" alt="">
+</a>
+<div class="carousel-caption">
+<h5>College</h5>
+<p>Apayao State College</p>
+</div>
+</div>
+</div>
+
+<button class="carousel-control-prev" type="button" data-bs-target="#carouselExample" data-bs-slide="prev">
+<span class="carousel-control-prev-icon"></span>
+</button>
+
+<button class="carousel-control-next" type="button" data-bs-target="#carouselExample" data-bs-slide="next">
+<span class="carousel-control-next-icon"></span>
+</button>
+
+</div>
+</section>
+
+<section id="Skills" class="py-5">
+<div class="container">
+<h2 class="text-center mb-5">My Skills</h2>
+
+<div class="row g-4">
+
+<div class="col-md-4">
+<div class="card h-100 shadow-sm">
+<img src="Farming.jpg" class="card-img-top" alt="">
+<div class="card-body text-center">
+<h5 class="card-title">Farming</h5>
+<p class="card-text">
+The skill of growing crops and taking care of animals to produce food and support daily living</p>
+</div>
+</div>
+</div>
+
+<div class="col-md-4">
+<div class="card h-100 shadow-sm">
+<img src="probemsolving.jpg" class="card-img-top" alt="">
+<div class="card-body text-center">
+<h5 class="card-title">Problem Solving</h5>
+<p class="card-text">
+The ability to think carefully and find good solutions when problems or challenges happen.
+</p>
+</div>
+</div>
+</div>
+
+<div class="col-md-4">
+<div class="card h-100 shadow-sm">
+<img src="leadership.jpg" class="card-img-top" alt="">
+<div class="card-body text-center">
+<h5 class="card-title">Leadership</h5>
+<p class="card-text">
+The ability to guide, support and influence others to work together and achieve a common goal.
+</p>
+</div>
+</div>
+</div>
+
+</div>
+</div>
+</section>
+</div>
+
+<script src="bootstrap-5.3.8-dist/js/bootstrap.bundle.js"></script>
+
+</body>
+</html>

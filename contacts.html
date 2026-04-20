@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contacts</title>
+
+    <link rel="stylesheet" href="bootstrap-5.3.8-dist/css/bootstrap.css">
+
+    <style>
+        body {
+            background:  honeydew;
+           color: darkgreen;
+        }
+
+        header {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-between;
+            align-items: center;
+            padding: 15px 20px;
+            background: lightblue;
+            color: #2f7a4f;
+        }
+
+        .logo {
+            font-weight: bold;
+            font-size: 20px;
+        }
+
+        nav {
+            display: flex;
+            flex-wrap: wrap;
+        }
+
+        nav a {
+            color:  darkgreen;
+            margin: 5px 10px;
+            text-decoration: none;
+        }
+
+        nav a:hover {
+            text-decoration: underline;
+        }
+
+        #contact {
+            padding: 40px 15px;
+        }
+
+        .contact-box {
+            max-width: 600px;
+            margin: auto;
+            background: white;
+            padding: 20px;
+            border-radius: 10px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+        }
+
+        .btn-custom {
+            background: #0d6efd;
+            color: white;
+            font-weight: bold;
+        }
+
+        .btn-custom:hover {
+            background: #0b5ed7;
+        }
+
+        @media (max-width: 576px) {
+            header {
+                text-align: center;
+            }
+
+            nav {
+                justify-content: center;
+                width: 100%;
+                margin-top: 10px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <div class="logo">My Portfolio</div>
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="aboutme.html">About Me</a>
+        <a href="contacts.html">Contacts</a>
+    </nav>
+</header>
+
+<section id="contact">
+  <div class="container">
+    <h2 class="text-center mb-4">Contact Me</h2>
+
+    <div class="contact-box">
+      <form>
+        <div class="mb-3">
+          <input type="text" class="form-control" placeholder="Your Name" required>
+        </div>
+
+        <div class="row">
+          <div class="col-12 col-md-6 mb-3">
+            <input type="email" class="form-control" placeholder="Your Email" required>
+          </div>
+          <div class="col-12 col-md-6 mb-3">
+            <input type="text" class="form-control" placeholder="Phone Number">
+          </div>
+        </div>
+
+        <div class="mb-3">
+          <select class="form-select">
+            <option selected>Please choose Address</option>
+            <option>Luna</option>
+            <option>Pudtol</option>
+            <option>Cagayan</option>
+          </select>
+        </div>
+
+        <div class="mb-3">
+          <textarea class="form-control" rows="4" placeholder="Your Message"></textarea>
+        </div>
+
+        <button type="submit" class="btn btn-custom w-100">
+          Submit →
+        </button>
+      </form>
+    </div>
+
+  </div>
+</section>
+
+
+<script src="bootstrap-5.3.8-dist/js/bootstrap.bundle.js"></script>
+
+</body>
+</html>
